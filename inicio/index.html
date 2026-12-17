@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#211a17">
-<meta name="description" content="Doce Capital — ideias, crédito e investimentos para cafeterias, confeitarias e pequenos negócios de doces.">
-<title>Doce Capital — Café, doces e crescimento</title>
+<meta name="description" content="Doce Capital — inspiração em arquitetura de cafeterias, livrarias-café, jardins, confeitarias e gestão financeira.">
+<title>Doce Capital — Arquitetura, café e experiências</title>
 <style>
 :root{--ink:#211a17;--muted:#786b63;--cream:#fbf7f0;--paper:#fffdf9;--coffee:#684535;--caramel:#c17b4b;--peach:#f1d8c4;--sage:#7e8b72;--line:#eadfd4;--shadow:0 18px 50px rgba(48,31,21,.10)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
@@ -26,13 +26,36 @@ footer{background:#211a17;color:#f6ece4;padding:42px 0 25px}.footer-top{display:
 @media(max-width:850px){.navlinks{display:none}.hero-grid,.callout{grid-template-columns:1fr}.hero{padding-top:48px}.hero-photo{min-height:380px}.hero-photo img{height:380px}.photo-sticker{left:10px}.articles{grid-template-columns:repeat(2,1fr)}.tool-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.newsletter-inner{align-items:start;flex-direction:column}.subscribe{max-width:100%}}
 @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.nav{height:68px}.brand{font-size:21px}.nav-cta{padding:10px 14px;font-size:12px}.hero{padding:42px 0}.hero-grid{gap:30px}h1{font-size:50px}.hero-copy{font-size:15px}.hero-actions{flex-wrap:wrap}.hero-photo img{height:340px}.stats-grid{gap:8px}.stat strong{font-size:23px}.stat span{font-size:10px}.stats{padding:18px 0}section{padding:64px 0}.articles{grid-template-columns:1fr}.article img{height:220px}.tool-card{padding:21px}.callout img{height:300px}.newsletter h2{font-size:30px}.subscribe{flex-direction:column}.subscribe button{padding:13px}.footer-top,.copyright{flex-direction:column}.footer-links{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.architecture-intro{max-width:650px;color:var(--muted);font-size:15px}
+.architecture-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.arch-card{position:relative;overflow:hidden;background:var(--paper);border:1px solid #eee3d8;border-radius:22px;box-shadow:0 5px 24px #39261909;transition:.35s}
+.arch-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.arch-image{height:310px;overflow:hidden;position:relative}
+.arch-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
+.arch-card:hover .arch-image img{transform:scale(1.05)}
+.arch-number{position:absolute;top:17px;left:17px;background:#fffdf0eF;color:var(--coffee);border-radius:999px;padding:7px 12px;font-size:11px;font-weight:800;letter-spacing:.08em}
+.arch-content{padding:25px 27px 27px}
+.arch-content h3{font:30px/1.05 Georgia,serif;letter-spacing:-.03em;margin:8px 0 12px}
+.arch-content>p{font-size:14px;color:var(--muted);margin-bottom:17px}
+.arch-tags{display:flex;flex-wrap:wrap;gap:7px}
+.arch-tags span{background:#f3e9df;color:#705441;padding:6px 10px;border-radius:999px;font-size:10px;font-weight:700}
+.arch-detail{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.arch-detail strong{display:block;color:var(--coffee);font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+.arch-detail span{display:block;color:var(--muted);font-size:12px;line-height:1.5}
+.architecture-note{margin-top:26px;padding:22px 25px;background:#efe4d8;border-radius:18px;display:flex;gap:18px;align-items:flex-start}
+.architecture-note .note-icon{font-size:26px}
+.architecture-note p{margin:0;color:#6c5c50;font-size:13px}
+.architecture-note strong{color:var(--coffee)}
+@media(max-width:700px){.architecture-grid{grid-template-columns:1fr}.arch-image{height:245px}.arch-content{padding:21px}.arch-content h3{font-size:27px}.architecture-note{padding:18px}}
+
 </style>
 </head>
 <body>
 <div class="topbar">Pequenos negócios, grandes ideias — conteúdo para crescer com consciência</div>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="brand-mark">☕</span> doce capital</a>
-<nav class="navlinks"><a href="#artigos">Artigos</a><a href="#calculadoras">Calculadoras</a><a href="#planejamento">Planejamento</a><a href="#sobre">Sobre</a></nav>
+<nav class="navlinks"><a href="#arquiteturas">Arquiteturas</a><a href="#artigos">Artigos</a><a href="#calculadoras">Calculadoras</a><a href="#planejamento">Planejamento</a></nav>
 <a class="nav-cta" href="#calculadoras">Planeje seu próximo passo</a>
 </div></header>
 <main>
@@ -55,6 +78,86 @@ footer{background:#211a17;color:#f6ece4;padding:42px 0 25px}.footer-top{display:
 <article class="article reveal" data-category="investimento"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=850&q=80" alt="Pães artesanais recém-assados"><div class="article-body"><span class="tag">Investimentos • 6 min</span><h3>Equipamentos: comprar agora ou esperar?</h3><p>Calcule capacidade, economia de tempo, manutenção e impacto na qualidade antes de investir.</p><a class="read" href="#" data-article="equipamentos">Ler guia</a></div></article>
 <article class="article reveal" data-category="gestao"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=850&q=80" alt="Cupcakes decorados em exposição"><div class="article-body"><span class="tag">Gestão • 5 min</span><h3>Preço de venda: sua receita precisa dar lucro</h3><p>Considere ingredientes, embalagem, mão de obra, despesas fixas, impostos e margem.</p><a class="read" href="#" data-article="precos">Ler guia</a></div></article>
 </div></div></section>
+
+<section id="arquiteturas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div><span class="eyebrow">Espaços que contam histórias</span><h2>Arquiteturas para<br>cafés memoráveis.</h2></div>
+      <p class="architecture-intro">Mais do que servir café e doces, uma cafeteria pode criar um lugar onde as pessoas querem permanecer. Explore conceitos de arquitetura, decoração e experiência para transformar uma ideia em um destino.</p>
+    </div>
+    <div class="architecture-grid">
+      <article class="arch-card reveal">
+        <div class="arch-image">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1100&q=85" alt="Cafeteria acolhedora com madeira, plantas e luz natural" loading="lazy">
+          <span class="arch-number">01 / AO AR LIVRE</span>
+        </div>
+        <div class="arch-content">
+          <span class="tag">Garden café</span>
+          <h3>O café com jardim secreto</h3>
+          <p>Uma cafeteria conectada a um jardim externo, com mesas entre plantas, caminhos de pedra, árvores de sombra e iluminação delicada. Ideal para brunch, encontros tranquilos e tardes demoradas.</p>
+          <div class="arch-tags"><span>Jardim externo</span><span>Pergolado</span><span>Materiais naturais</span><span>Luz aconchegante</span></div>
+          <div class="arch-detail">
+            <div><strong>Elemento principal</strong><span>Um pátio verde que funciona como extensão do salão.</span></div>
+            <div><strong>Experiência</strong><span>Contato com a natureza, refeições ao ar livre e clima de refúgio.</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="arch-card reveal">
+        <div class="arch-image">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1100&q=85" alt="Biblioteca com estantes altas e espaço de leitura" loading="lazy">
+          <span class="arch-number">02 / CULTURA E CONFORTO</span>
+        </div>
+        <div class="arch-content">
+          <span class="tag">Book café</span>
+          <h3>A cafeteria que também é livraria</h3>
+          <p>Estantes do chão ao teto, poltronas generosas, sofás confortáveis, luminárias de leitura e pequenos nichos silenciosos. Um espaço para pedir um cappuccino, escolher um livro e ficar sem pressa.</p>
+          <div class="arch-tags"><span>Livraria integrada</span><span>Sofás e poltronas</span><span>Ilhas de leitura</span><span>Acústica suave</span></div>
+          <div class="arch-detail">
+            <div><strong>Elemento principal</strong><span>Uma biblioteca central com assentos distribuídos em pequenos ambientes.</span></div>
+            <div><strong>Experiência</strong><span>Leitura, trabalho leve, clubes do livro e encontros culturais.</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="arch-card reveal">
+        <div class="arch-image">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1100&q=85" alt="Estufa verde com plantas e luz natural" loading="lazy">
+          <span class="arch-number">03 / LUZ NATURAL</span>
+        </div>
+        <div class="arch-content">
+          <span class="tag">Greenhouse café</span>
+          <h3>Uma cafeteria dentro de uma estufa</h3>
+          <p>Estrutura de vidro, pé-direito alto, vegetação abundante e mesas cercadas por folhagens. A luz natural vira parte da decoração e cria um ambiente marcante para fotos e momentos de pausa.</p>
+          <div class="arch-tags"><span>Telhado envidraçado</span><span>Jardim interno</span><span>Ventilação planejada</span><span>Design biofílico</span></div>
+          <div class="arch-detail">
+            <div><strong>Elemento principal</strong><span>Uma cobertura translúcida com controle de calor e sombreamento.</span></div>
+            <div><strong>Experiência</strong><span>Atmosfera de jardim protegido, fresca e cheia de luz.</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="arch-card reveal">
+        <div class="arch-image">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1100&q=85" alt="Interior de cafeteria com balcão, mesas e iluminação acolhedora" loading="lazy">
+          <span class="arch-number">04 / CONFEITARIA ABERTA</span>
+        </div>
+        <div class="arch-content">
+          <span class="tag">Pâtisserie atelier</span>
+          <h3>A confeitaria com cozinha à vista</h3>
+          <p>Um balcão-vitrine de doces como protagonista, cozinha parcialmente aberta e materiais quentes como madeira, pedra e metal. O cliente acompanha o cuidado artesanal e escolhe os produtos direto da exposição.</p>
+          <div class="arch-tags"><span>Vitrine de sobremesas</span><span>Cozinha-show</span><span>Balcão central</span><span>Identidade artesanal</span></div>
+          <div class="arch-detail">
+            <div><strong>Elemento principal</strong><span>Uma vitrine iluminada que valoriza bolos, tortas e doces autorais.</span></div>
+            <div><strong>Experiência</strong><span>Transparência, aromas da produção e conexão com o produto.</span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="architecture-note reveal">
+      <div class="note-icon">✦</div>
+      <p><strong>Uma ideia para combinar conceitos:</strong> imagine uma livraria-café com jardim nos fundos. Na frente, balcão de doces e café especial; no centro, estantes e sofás; ao fundo, um pátio com plantas, mesas pequenas e iluminação de fim de tarde. Assim, o espaço oferece diferentes experiências sem perder uma identidade única. Adapte o projeto ao terreno, clima, acessibilidade, normas locais e orçamento, sempre com apoio de profissionais habilitados.</p>
+    </div>
+  </div>
+</section>
+
 <section class="tools" id="calculadoras"><div class="wrap">
 <span class="eyebrow">Ferramentas gratuitas</span><h2>Faça as contas antes<br>de dar o próximo passo.</h2><p class="tools-intro">Use as simulações abaixo para ter uma estimativa inicial. Os resultados são ilustrativos e não representam uma oferta de crédito ou promessa de rendimento.</p>
 <div class="tool-grid">
